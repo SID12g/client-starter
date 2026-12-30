@@ -1,0 +1,14 @@
+node_modules
+dist
+.turbo
+.swc
+.expo
+expo-env.d.ts
+*.tsbuildinfo
+*.log
+.DS_Store
+.env
+.env*.local
+
+apps/native/ios
+apps/native/android

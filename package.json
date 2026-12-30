@@ -1,0 +1,36 @@
+{
+  "name": "client-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start:dev": "turbo run start:dev",
+    "start:native": "pnpm --filter native start",
+    "ios": "turbo run build --filter=@packages/bridge && pnpm --filter native ios",
+    "android": "turbo run build --filter=@packages/bridge && pnpm --filter native android",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "lint": "eslint apps packages --ext .ts,.tsx"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "pnpm": ">=9.5.0 <10"
+  },
+  "devDependencies": {
+    "@styled/typescript-styled-plugin": "^1.0.1",
+    "@types/node": "catalog:type",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-import-resolver-typescript": "^3.6.3",
+    "eslint-plugin-import": "^2.30.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "prettier": "^3.0.0",
+    "rollup": "catalog:build",
+    "tslib": "^2.8.1",
+    "turbo": "^2.7.5",
+    "typescript": "catalog:build"
+  }
+}

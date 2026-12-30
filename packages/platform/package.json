@@ -1,0 +1,17 @@
+{
+  "name": "@packages/platform",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "워크스페이스 공용 빌드·툴링 설정",
+  "exports": {
+    "./rollup": "./rollup.mjs",
+    "./tsconfig/library.json": "./tsconfig/library.json"
+  },
+  "dependencies": {
+    "@rollup/plugin-commonjs": "catalog:build",
+    "@rollup/plugin-json": "catalog:build",
+    "@rollup/plugin-node-resolve": "catalog:build",
+    "@rollup/plugin-typescript": "catalog:build"
+  }
+}

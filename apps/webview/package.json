@@ -1,0 +1,35 @@
+{
+  "name": "webview",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start:dev": "vite --host",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@emotion/react": "catalog:ui",
+    "@emotion/styled": "catalog:ui",
+    "@stackflow/config": "catalog:routing",
+    "@stackflow/core": "catalog:routing",
+    "@stackflow/plugin-basic-ui": "catalog:routing",
+    "@stackflow/plugin-history-sync": "catalog:routing",
+    "@stackflow/plugin-renderer-basic": "catalog:routing",
+    "@stackflow/react": "catalog:routing",
+    "@tanstack/react-query": "^5.64.2",
+    "react": "catalog:react",
+    "react-dom": "catalog:react"
+  },
+  "devDependencies": {
+    "@packages/bridge": "workspace:*",
+    "@swc/plugin-emotion": "^14.9.0",
+    "@types/react": "catalog:type",
+    "@types/react-dom": "catalog:type",
+    "@vitejs/plugin-react-swc": "^3.7.2",
+    "typescript": "catalog:build",
+    "vite": "^6.0.5"
+  }
+}
