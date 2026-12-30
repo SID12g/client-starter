@@ -15,6 +15,8 @@ export default defineConfig({
     ),
   },
   plugins: [react({ plugins: [['@swc/plugin-emotion', {}]] })],
+  // turbo가 함께 출력하는 다른 태스크의 로그를 지우지 않도록 함
+  clearScreen: false,
   // native의 WEBVIEW_URL과 같은 포트
   server: { port: 5273, strictPort: true },
 });

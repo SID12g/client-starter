@@ -223,6 +223,8 @@ export function defineLibrary(pkgDir, options = {}) {
         failOnVendoredDeps(),
       ],
       external: createExternal(pkgDir, external),
+      // - turbo가 여러 태스크 로그를 한 화면에 출력하므로, 지우면 webview 접속 링크까지 사라짐
+      watch: { clearScreen: false },
     },
   ];
 }
